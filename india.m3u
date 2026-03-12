@@ -1,0 +1,19 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="AajTak.in" group-title="News",Aaj Tak
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+
+#EXTINF:-1 tvg-id="IndiaToday.in" group-title="News",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodayhd/master.m3u8
+
+#EXTINF:-1 tvg-id="9XM.in" group-title="Music",9XM
+https://9xm-live.akamaized.net/hls/live/2044482/9xm/master.m3u8
+
+#EXTINF:-1 tvg-id="B4UMusic.in" group-title="Music",B4U Music
+https://d3k2p6n3n46x9k.cloudfront.net/out/v1/b4umusic/master.m3u8
+
+#EXTINF:-1 tvg-id="B4UMovies.in" group-title="Movies",B4U Movies
+https://d3k2p6n3n46x9k.cloudfront.net/out/v1/b4umovies/master.m3u8
+
+#EXTINF:-1 tvg-id="Aastha.in" group-title="Devotional",Aastha TV
+https://aastha-live.akamaized.net/hls/live/2037965/aastha/master.m3u8
